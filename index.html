@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kinship Graphics & Prints</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <img src="468836663_1049075230563270_7531906506073275578_n.jpg" alt="Kinship Logo" class="logo-img" />
+      <h1 class="brand-name">Kinship Graphics & Prints</h1>
+    </div>
+    <nav class="navbar">
+      <a href="#services">Services</a>
+      <a href="#value">Why Us</a>
+      <a href="#features">Features</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>High-Quality Printing for Every Need</h2>
+      <p>Tarpaulins, Business Cards, Shirts & More</p>
+      <a href="#contact" class="cta">Get a Quote</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <h2>What We Print</h2>
+    <div class="service-grid">
+      <div class="card">Tarpaulins</div>
+      <div class="card">Business Cards</div>
+      <div class="card">Custom T-Shirts</div>
+      <div class="card">Stickers</div>
+    </div>
+  </section>
+
+  <!-- Value -->
+  <section id="value" class="value">
+    <h2>Why Choose Us?</h2>
+    <p>Affordable, Fast Turnaround, Personalized Designs</p>
+    <ul>
+      <li>✔ Locally Trusted</li>
+      <li>✔ Always Open</li>
+      <li>✔ High Print Quality</li>
+    </ul>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <h2>Our Features</h2>
+    <div class="grid">
+      <div class="feature-box">🚀 Rush Orders</div>
+      <div class="feature-box">💰 Bulk Discounts</div>
+      <div class="feature-box">🎨 Custom Designs</div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials">
+    <h2>Customer Testimonials</h2>
+    <blockquote>
+      "Super sulit at mabilis ang service!" – Happy Client
+    </blockquote>
+
+    <!-- Comment Form -->
+    <div class="comment-form">
+      <h3>Leave Your Feedback</h3>
+      <form id="commentForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <textarea id="comment" placeholder="Your Comment" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <div id="commentsDisplay"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Get in Touch</h2>
+    <p>📍 Blk 27, Lot 49 Model Community Pio, Porac, Philippines, 2008</p>
+    <p>📞 0965 623 9315</p>
+    <p>📧 kinship.gprints@gmail.com</p>
+
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Kinship Graphics & Prints</p>
+    <p>Follow us on:
+      <a href="https://tiktok.com/@kinship.graphics">TikTok</a> |
+      <a href="https://instagram.com/kinship_graphics.prints">Instagram</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('commentForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const comment = document.getElementById('comment').value.trim();
+
+      if (name && comment) {
+        const commentBlock = document.createElement('p');
+        commentBlock.innerHTML = `<strong>${name}:</strong> ${comment}`;
+        document.getElementById('commentsDisplay').appendChild(commentBlock);
+
+        // Clear fields
+        document.getElementById('name').value = '';
+        document.getElementById('comment').value = '';
+      }
+    });
+  </script>
+
+</body>
+</html>
